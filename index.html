@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Elari Misu Coffee Shop</title>
+<style>
+:root{
+  --sage:#9caf88;
+  --dark-brown:#3b2a1a;
+  --light-brown:#e9d6c3;
+  --card:#f3e6d9;
+}
+*{box-sizing:border-box;margin:0;padding:0;font-family:Arial, sans-serif;}
+body{background:var(--light-brown);color:var(--dark-brown);}  
+
+header{
+  background:var(--dark-brown);
+  color:white;
+  padding:20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+header h1{color:var(--sage);} 
+nav a{
+  color:white;
+  margin-left:15px;
+  text-decoration:none;
+  font-size:14px;
+}
+
+.hero{
+  padding:50px 20px;
+  text-align:center;
+  background:linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.4)), url('https://images.unsplash.com/photo-1509042239860-f550ce710b93');
+  background-size:cover;
+  color:white;
+}
+.hero h2{font-size:40px;margin-bottom:10px;color:var(--sage);}  
+.hero p{max-width:600px;margin:auto;}
+
+section{padding:40px 20px;max-width:1100px;margin:auto;}  
+
+.title{text-align:center;margin-bottom:25px;}
+.title h3{color:var(--dark-brown);}  
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:var(--card);
+  border-radius:15px;
+  padding:15px;
+  text-align:center;
+  box-shadow:0 4px 8px rgba(0,0,0,.15);
+}
+.card h4{margin:10px 0;color:var(--dark-brown);}  
+.price{
+  background:var(--sage);
+  color:white;
+  display:inline-block;
+  padding:5px 10px;
+  border-radius:20px;
+  margin-top:5px;
+  font-size:14px;
+}
+
+.about{
+  background:var(--sage);
+  color:white;
+  border-radius:15px;
+  padding:25px;
+}
+
+footer{
+  background:var(--dark-brown);
+  color:white;
+  padding:30px 20px;
+  margin-top:40px;
+}
+.footer-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+}
+
+small{display:block;text-align:center;margin-top:20px;color:#ccc;}  
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Elari Misu</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>Freshly Brewed Coffee & Cozy Bites</h2>
+  <p>Enjoy high quality coffee, refreshing drinks, delicious pasta and sweet pastries made with love at Elari Misu.</p>
+</div>
+
+<section id="about">
+  <div class="title"><h3>About Our Shop</h3></div>
+  <div class="about">
+    <p>Elari Misu is a cozy coffee shop that serves freshly brewed coffee, creative drinks, warm pasta dishes and soft pastries. Our goal is to give customers a relaxing place where they can enjoy affordable and high‑quality food and drinks every day or on special occasions.</p>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="title"><h3>Coffee</h3></div>
+  <div class="grid">
+    <div class="card"><h4>Espresso</h4><div class="price">₱100</div></div>
+    <div class="card"><h4>Americano</h4><div class="price">₱120</div></div>
+    <div class="card"><h4>Cappuccino</h4><div class="price">₱150</div></div>
+    <div class="card"><h4>Café Latte</h4><div class="price">₱160</div></div>
+    <div class="card"><h4>Mocha</h4><div class="price">₱170</div></div>
+  </div>
+
+  <div class="title" style="margin-top:40px"><h3>Drinks</h3></div>
+  <div class="grid">
+    <div class="card"><h4>Matcha Latte</h4><div class="price">₱180</div></div>
+    <div class="card"><h4>Caramel Milk Tea</h4><div class="price">₱150</div></div>
+    <div class="card"><h4>Chocolate Shake</h4><div class="price">₱170</div></div>
+    <div class="card"><h4>Strawberry Shake</h4><div class="price">₱160</div></div>
+    <div class="card"><h4>Iced Vanilla Latte</h4><div class="price">₱190</div></div>
+  </div>
+
+  <div class="title" style="margin-top:40px"><h3>Pasta</h3></div>
+  <div class="grid">
+    <div class="card"><h4>Carbonara</h4><div class="price">₱180</div></div>
+    <div class="card"><h4>Spaghetti</h4><div class="price">₱150</div></div>
+    <div class="card"><h4>Pesto Pasta</h4><div class="price">₱170</div></div>
+    <div class="card"><h4>Mac & Cheese</h4><div class="price">₱160</div></div>
+  </div>
+
+  <div class="title" style="margin-top:40px"><h3>Pastries</h3></div>
+  <div class="grid">
+    <div class="card"><h4>Croissant</h4><div class="price">₱120</div></div>
+    <div class="card"><h4>Chocolate Muffin</h4><div class="price">₱130</div></div>
+    <div class="card"><h4>Cinnamon Roll</h4><div class="price">₱150</div></div>
+    <div class="card"><h4>Cheesecake Slice</h4><div class="price">₱200</div></div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="footer-grid">
+    <div>
+      <h3 style="color:var(--sage)">Elari Misu</h3>
+      <p>A calm place for coffee lovers and food seekers.</p>
+    </div>
+    <div>
+      <h4>Contact Us</h4>
+      <p>Email: iceemariano5@gmail.com</p>
+      <p>Phone: 09541557751</p>
+    </div>
+  </div>
+  <small>© 2026 Elari Misu Coffee Shop</small>
+</footer>
+
+</body>
+</html>
